@@ -1,2 +1,1 @@
-this is me in file 1
-this is me in file 1 bossss
+we are on third commit and we are commiting with practicpy.ipynb
